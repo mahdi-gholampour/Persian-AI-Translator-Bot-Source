@@ -1,0 +1,68 @@
+{
+  "scope": "Actual handler execution with scripted adapters. No live model translation or real Telegram messages.",
+  "cases": [
+    {
+      "case": "Text message",
+      "input": "Hello, the report is ready.",
+      "authorized": true,
+      "adapter_calls": [
+        "translation adapter"
+      ],
+      "replies": [
+        "سلام، گزارش آماده است."
+      ]
+    },
+    {
+      "case": "Photo caption",
+      "input": "Inspection complete.",
+      "authorized": true,
+      "adapter_calls": [
+        "translation adapter"
+      ],
+      "replies": [
+        "بازرسی تکمیل شد."
+      ]
+    },
+    {
+      "case": "Voice workflow",
+      "input": "Scripted seven-byte audio fixture, not speech",
+      "authorized": true,
+      "adapter_calls": [
+        "get file",
+        "download fixture bytes",
+        "transcription adapter",
+        "translation adapter"
+      ],
+      "replies": [
+        "شیفت بعدی ساعت هشت شروع می‌شود."
+      ]
+    },
+    {
+      "case": "Unauthorized message",
+      "input": "Fictional unauthorized text",
+      "authorized": false,
+      "adapter_calls": [],
+      "replies": []
+    },
+    {
+      "case": "Oversized audio",
+      "input": "Declared 21 MiB",
+      "authorized": true,
+      "adapter_calls": [],
+      "replies": [
+        "Audio exceeds the configured 20 MB limit."
+      ]
+    },
+    {
+      "case": "Service unavailable",
+      "input": "Hello, the report is ready.",
+      "authorized": true,
+      "adapter_calls": [
+        "translation adapter"
+      ],
+      "replies": [
+        "Translation failed. Please try again later."
+      ]
+    }
+  ]
+}
