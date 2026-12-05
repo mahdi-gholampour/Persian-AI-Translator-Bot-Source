@@ -1,0 +1,18 @@
+{
+  "commit": "01ba322ee9516736ffd248c49b7f2e0d0908fc14",
+  "run_id": 47347987879,
+  "job_id": 145092622207,
+  "scope": "Actual rendered fictional offline walkthrough with scripted adapters. No live chat or external service output.",
+  "captures": [
+    {
+      "file": "walkthrough-1280.jpg",
+      "git_blob_sha": "5060eb572636eb95e2893b09c7b19a47ec3f5fc5",
+      "sha256": "83baab775fd27f23c95f8f11de1f4e71f265f8ed3488fe120c55c74e9f524a82"
+    },
+    {
+      "file": "walkthrough-390.jpg",
+      "git_blob_sha": "e8bd1049a1e540dfbe63c83b60ed5af8896acd9b",
+      "sha256": "b2b7876504b6699b294cca9dadbd8d51637901b67294eb188aa7ad3fef2da429"
+    }
+  ]
+}
